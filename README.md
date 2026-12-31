@@ -4,7 +4,7 @@
 
 ## (01) About
 
-I’m **Mohsin Raza**, a software engineering student in Sahiwal, Pakistan. I build Android apps and websites around things I want to try myself. ApexTunes started with a wish to keep streamed music and local files in one place. With GestIQ, I wanted to see if I could draw in a browser using just a webcam and my fingertips.
+I'm Mohsin Raza, a Aspiring Software Engineer and Graphic Designer passionate about building digital experiences. I work with Python, C++, JavaScript, and modern technologies, with interests in AI, Android development, and open-source projects. I love turning creative ideas into practical solutions.
 
 ## (02) Selected work
 
