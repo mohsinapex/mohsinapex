@@ -40,7 +40,7 @@ I'm Mohsin Raza, a Aspiring Software Engineer and Graphic Designer passionate ab
 
 ## (05) Say hi?
 
-[Send me your idea](mailto:mohsinapexx@gmail.com) - [connect on LinkedIn](https://www.linkedin.com/in/mohsinapex/) [Be Friends?](https://www.instagram.com/mohsinapex/) .
+[Send me your idea](mailto:mohsinapexx@gmail.com) - [connect on LinkedIn](https://www.linkedin.com/in/mohsinapex/) - [Be Friends?](https://www.instagram.com/mohsinapex/).
 
 <!-- quote -->
 <picture>
