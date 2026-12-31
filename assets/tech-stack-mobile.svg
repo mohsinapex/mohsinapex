@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 462" width="360" height="462" role="img" aria-labelledby="tools">
+  <title id="tools">HTML5, CSS3, JavaScript, TypeScript, React, Kotlin, Shell, Node.js, MySQL, MongoDB, Git, GitHub, Vercel, Netlify, AI, Adobe, Photoshop, Illustrator, Canva</title>
+  <style>.label{font: 600 13px Arial, sans-serif;fill:#737d88;text-anchor:middle}@media(prefers-color-scheme:dark){.label{fill:#c4cbd3}}</style>
+  <defs>
+    <linearGradient id="kotlin" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#783cff"/><stop offset=".52" stop-color="#b308de"/><stop offset="1" stop-color="#ff4747"/></linearGradient>
+    <linearGradient id="canva" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#00d9c5"/><stop offset=".5" stop-color="#1098ed"/><stop offset="1" stop-color="#8b27fa"/></linearGradient>
+  </defs>
+  <g transform="translate(17 3)">
+    <title>HTML5</title>
+    <rect width="56" height="56" rx="13" fill="#e34b24" stroke="#9299a5" stroke-opacity=".16"/>
+    <path fill="#eee" d="M9 7h38l-3.5 38L28 49.5 12.5 45z"/><path fill="white" d="M28 10h16l-3 33-13 3z"/><path fill="#e34b24" d="M15 14h26l-.5 5H21l.5 5H40l-1.5 15.5L28 42.5l-10.5-3-.7-8.2H22l.4 4.1 5.6 1.5 5.6-1.5.6-6.2H16.3z"/>
+    <text x="28" y="75" class="label">HTML5</text>
+  </g>
+  <g transform="translate(107 3)">
+    <title>CSS3</title>
+    <rect width="56" height="56" rx="13" fill="#117abc" stroke="#9299a5" stroke-opacity=".16"/>
+    <path fill="#eee" d="M9 7h38l-3.5 38L28 49.5 12.5 45z"/><path fill="white" d="M28 10h16l-3 33-13 3z"/><path fill="#117abc" d="M15 14h26L38.6 39.4 28 42.5l-10.5-3-.7-8H22l.5 4 5.5 1.5 5.6-1.5.6-6.5H17l-.4-5h18.1l.5-5H15.4z"/>
+    <text x="28" y="75" class="label">CSS3</text>
+  </g>
+  <g transform="translate(197 3)">
+    <title>JavaScript</title>
+    <rect width="56" height="56" rx="13" fill="#f7df1e" stroke="#9299a5" stroke-opacity=".16"/>
+    <text font-family="Arial, sans-serif" text-anchor="middle" x="33" y="48" font-weight="bold" font-size="30" letter-spacing="-1.4" fill="#22252d">JS</text>
+    <text x="28" y="75" class="label">JavaScript</text>
+  </g>
+  <g transform="translate(287 3)">
+    <title>TypeScript</title>
+    <rect width="56" height="56" rx="13" fill="#3178c6" stroke="#9299a5" stroke-opacity=".16"/>
+    <text font-family="Arial, sans-serif" text-anchor="middle" x="32" y="48" font-weight="bold" font-size="30" letter-spacing="-1.4" fill="#fff">TS</text>
+    <text x="28" y="75" class="label">TypeScript</text>
+  </g>
+  <g transform="translate(17 98)">
+    <title>React</title>
+    <rect width="56" height="56" rx="13" fill="#212633" stroke="#9299a5" stroke-opacity=".16"/>
+    <circle fill="#61dafb" cx="28" cy="28" r="4"/><ellipse transform="rotate(0 28 28)" cx="28" cy="28" rx="23.5" ry="9" fill="none" stroke="#61dafb" stroke-width="2.1"/><ellipse transform="rotate(60 28 28)" cx="28" cy="28" rx="23.5" ry="9" fill="none" stroke="#61dafb" stroke-width="2.1"/><ellipse transform="rotate(120 28 28)" cx="28" cy="28" rx="23.5" ry="9" fill="none" stroke="#61dafb" stroke-width="2.1"/>
+    <text x="28" y="75" class="label">React</text>
+  </g>
+  <g transform="translate(107 98)">
+    <title>Kotlin</title>
+    <rect width="56" height="56" rx="13" fill="#212633" stroke="#9299a5" stroke-opacity=".16"/>
+    <path fill="url(#kotlin)" d="M8 8h40L28 28l20 20H8Z"/>
+    <text x="28" y="75" class="label">Kotlin</text>
+  </g>
+  <g transform="translate(197 98)">
+    <title>Shell</title>
+    <rect width="56" height="56" rx="13" fill="#212633" stroke="#9299a5" stroke-opacity=".16"/>
+    <path d="M28 5 48 16.5v23L28 51 8 39.5v-23Z" stroke="#eee" fill="none" stroke-width="1.5"/><path fill="#fafafa" d="M47.8 17 28 28.5V51l19.8-11.5z"/><path d="m32 35 3 1-3 4" fill="none" stroke="#252835" stroke-width="2"/><path d="m37 38 5-3" stroke="#149550" stroke-width="1.8"/>
+    <text x="28" y="75" class="label">Shell</text>
+  </g>
+  <g transform="translate(287 98)">
+    <title>Node.js</title>
+    <rect width="56" height="56" rx="13" fill="#202c25" stroke="#9299a5" stroke-opacity=".16"/>
+    <path d="M28 6 47 17v22L28 50 9 39V17Z" stroke="#81ca63" fill="none" stroke-width="2.8"/><text font-family="Arial, sans-serif" text-anchor="middle" x="28" y="35" font-weight="bold" font-size="20" letter-spacing="-1.4" fill="#81ca63">JS</text>
+    <text x="28" y="75" class="label">Node.js</text>
+  </g>
+  <g transform="translate(17 193)">
+    <title>MySQL</title>
+    <rect width="56" height="56" rx="13" fill="#073453" stroke="#9299a5" stroke-opacity=".16"/>
+    <g fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8" stroke="#6ed2ff"><path d="M47 42q-4-5-11-6l5-2q-5-3-8-10Q28 13 15 13 5 7 7 13l6 7q0 6 5 9l1-6q4 12 14 15l-4-6q5 4 7 8 6 0 11 2z"/><path d="M17 16.8l1.6.8"/></g>
+    <text x="28" y="75" class="label">MySQL</text>
+  </g>
+  <g transform="translate(107 193)">
+    <title>MongoDB</title>
+    <rect width="56" height="56" rx="13" fill="#132c28" stroke="#9299a5" stroke-opacity=".16"/>
+    <path fill="#4eb545" d="M28 4C26 12 15 17 17 29q1 10 11 17Q40 38 39 24C38 14 30 11 28 4Z"/><path fill="#138449" d="M28 4C26 12 15 17 17 29q1 10 11 17z"/><path fill="#bce5bf" d="m27 42 1-22 1.4 30h-2z"/>
+    <text x="28" y="75" class="label">MongoDB</text>
+  </g>
+  <g transform="translate(197 193)">
+    <title>Git</title>
+    <rect width="56" height="56" rx="13" fill="#f05133" stroke="#9299a5" stroke-opacity=".16"/>
+    <g fill="none" stroke="white" stroke-width="3.7"><path d="m13 8 26 26M25 20v19"/></g><g fill="white"><circle cx="25" cy="20" r="4.5"/><circle cx="39" cy="34" r="4.5"/><circle cx="25" cy="39" r="4.5"/></g>
+    <text x="28" y="75" class="label">Git</text>
+  </g>
+  <g transform="translate(287 193)">
+    <title>GitHub</title>
+    <rect width="56" height="56" rx="13" fill="#212633" stroke="#9299a5" stroke-opacity=".16"/>
+    <path transform="translate(7 7) scale(2.625)" fill="white" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/>
+    <text x="28" y="75" class="label">GitHub</text>
+  </g>
+  <g transform="translate(17 288)">
+    <title>Vercel</title>
+    <rect width="56" height="56" rx="13" fill="#060708" stroke="#9299a5" stroke-opacity=".16"/>
+    <path fill="#fff" d="M28 9 49 45H7Z"/>
+    <text x="28" y="75" class="label">Vercel</text>
+  </g>
+  <g transform="translate(107 288)">
+    <title>Netlify</title>
+    <rect width="56" height="56" rx="13" fill="#09333e" stroke="#9299a5" stroke-opacity=".16"/>
+    <g stroke="#35e7de" fill="none" stroke-width="3.5"><path d="M4 28H17m22 0h13M28 4v12m0 24v12M10 10l9 9m-9 27 9-9m18-18 9-9"/><path d="M23 35V21l10 14V21" stroke="white"/></g>
+    <text x="28" y="75" class="label">Netlify</text>
+  </g>
+  <g transform="translate(197 288)">
+    <title>AI</title>
+    <rect width="56" height="56" rx="13" fill="#20261d" stroke="#9299a5" stroke-opacity=".16"/>
+    <path fill="#d5ff3e" d="M24 9Q26 27 43 30 26 32 24 50 21 32 5 30 21 27 24 9ZM41 5Q42 14 51 15 42 16 41 25 40 16 31 15 40 14 41 5Z"/>
+    <text x="28" y="75" class="label">AI</text>
+  </g>
+  <g transform="translate(287 288)">
+    <title>Adobe</title>
+    <rect width="56" height="56" rx="13" fill="#f32620" stroke="#9299a5" stroke-opacity=".16"/>
+    <path fill="white" d="M7 43 21 11h14l14 32H38L28 18l-6.5 16h7l3.8 9Z"/>
+    <text x="28" y="75" class="label">Adobe</text>
+  </g>
+  <g transform="translate(62 383)">
+    <title>Photoshop</title>
+    <rect width="56" height="56" rx="13" fill="#001e36" stroke="#9299a5" stroke-opacity=".16"/>
+    <text font-family="Arial, sans-serif" text-anchor="middle" x="27.5" y="39" font-weight="bold" font-size="32" letter-spacing="-1.4" fill="#31a8ff">Ps</text>
+    <text x="28" y="75" class="label">Photoshop</text>
+  </g>
+  <g transform="translate(152 383)">
+    <title>Illustrator</title>
+    <rect width="56" height="56" rx="13" fill="#330000" stroke="#9299a5" stroke-opacity=".16"/>
+    <text font-family="Arial, sans-serif" text-anchor="middle" x="27.5" y="39" font-weight="bold" font-size="32" letter-spacing="-1.4" fill="#ff9a00">Ai</text>
+    <text x="28" y="75" class="label">Illustrator</text>
+  </g>
+  <g transform="translate(242 383)">
+    <title>Canva</title>
+    <rect width="56" height="56" rx="13" fill="url(#canva)" stroke="#9299a5" stroke-opacity=".16"/>
+    <path fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" d="M36 23c6-9 2-14-4-13-8 1-17 13-17 24 0 16 18 16 26 1"/>
+    <text x="28" y="75" class="label">Canva</text>
+  </g>
+</svg>

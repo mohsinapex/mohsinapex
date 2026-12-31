@@ -1,21 +1,52 @@
-![header](https://github-animatedbanner.vercel.app/api/banner?type=terminal&preset=monochrome&pattern=diagonal&patternOpacity=0.14104599032469162&particles=matrix&particleCount=60&particleColor=%2300ff88&overlay=texture&overlayOpacity=0.3558411498022791&speed=0.6960385394843789&text=Mohsin+Raza&fontFamily=Orbitron&fontSize=76&fontWeight=700&fontColor=%2300ff88&animation=typewriter&desc=Software+Engineer&descFontSize=34)
-                                    
- #### I'm Mohsin Raza, a Software Engineering student and developer passionate about building modern, practical, open-source softwares & AI Agents. I enjoy working with web technologies, Android development, and programming, while continuously learning new tools and improving my skills.<br></br> I believe in learning by building, experimenting with ideas, and turning them into real projects.
-</br>
+<a href="#01-about"><img src="./assets/banner.svg" width="100%" alt="Hi, I’m Mohsin Raza. Aspiring Software Engineer and Web Developer from Sahiwal, Pakistan."></a>
 
+[GitHub](https://github.com/mohsinapex) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/mohsinapex/) &nbsp; · &nbsp; [Instagram](https://www.instagram.com/mohsinapex/) &nbsp; · &nbsp; [Email](mailto:mohsinapexx@gmail.com)
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/theofficialmohsin) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/mohsinapex) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/mohsinapex) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mohsinapexx@gmail.com) 
+## (01) About
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=gruvbox)
-<div align="center">
-  
-![Profile Views](https://komarev.com/ghpvc/?username=mohsinapex&color=blue)
+I’m **Mohsin Raza**, a software engineering student in Sahiwal, Pakistan. I build Android apps and websites around things I want to try myself. ApexTunes started with a wish to keep streamed music and local files in one place. With GestIQ, I wanted to see if I could draw in a browser using just a webcam and my fingertips.
 
-</div>
+## (02) Selected work
 
+**01 &nbsp; [ApexTunes](https://github.com/mohsinapex/ApexTunes)** — An ad-free Android player that brings streaming and local music into one library. Make playlists, listen offline and keep the music going in the background.  
+<sub>Kotlin · Material You<!-- stars:apextunes --> · ★ 15<!-- /stars:apextunes --></sub>
 
- 
+**02 &nbsp; [GestIQ](https://github.com/mohsinapex/GestIQ)** — Move the cursor with your hand and pinch to draw in the air. The browser tracks your fingertips through your webcam.  
+<sub>JavaScript · MediaPipe<!-- stars:gestiq --><!-- /stars:gestiq --> · <a href="https://gest-iq.vercel.app/">Try GestIQ ↗</a></sub>
+
+**03 &nbsp; [Apex-Route](https://github.com/mohsinapex/Apex-Route)** — Switch Android audio between the loudspeaker and the earpiece when you want to listen privately.  
+<sub>Kotlin<!-- stars:apex-route --> · ★ 1<!-- /stars:apex-route --></sub>
+
+**04 &nbsp; [apextunes.fm](https://github.com/mohsinapex/apextunes.fm)** — The web companion to ApexTunes. Try the player, follow synced lyrics and download the latest Android release.  
+<sub>HTML<!-- stars:apextunes.fm --><!-- /stars:apextunes.fm --> · <a href="https://apextunes.eu.cc/">Visit ApexTunes ↗</a></sub>
+
+## (03) TechStack
+
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/tech-stack-mobile.svg">
+    <img src="./assets/tech-stack.svg" width="630" alt="HTML5, CSS3, JavaScript, TypeScript, React, Kotlin, Shell, Node.js, MySQL, MongoDB, Git, GitHub, Vercel, Netlify, AI, Adobe, Photoshop, Illustrator and Canva">
+  </picture>
+</p>
+
+## (04) By the numbers
+
+<!-- activity -->
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/stats-mobile.svg">
+  <img src="./assets/stats.svg" width="100%" alt="Last 365 days · Contributions 249 · Current streak 8 · Best streak 8 · Stars 16 · Public repos 5 · Active days 29 · Kotlin 87% · JavaScript 7% · HTML 5% · CSS 1%">
+</picture>
+<!-- /activity -->
+
+## (05) Say hi
+
+Which gesture would you teach GestIQ next? [Send me your idea](mailto:mohsinapexx@gmail.com) or [connect on LinkedIn](https://www.linkedin.com/in/mohsinapex/).
+
+<!-- quote -->
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/quote-mobile.svg">
+  <img src="./assets/quote.svg" width="100%" alt="A quiet interface leaves room for the music.">
+</picture>
+<!-- /quote -->
+
+<sub>Mohsin Raza · Aspiring Software Engineer and Web Developer · Sahiwal, Pakistan</sub>

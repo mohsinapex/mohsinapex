@@ -1,0 +1,31 @@
+The best part of a prototype is the question it answers.
+A good error message gives you your next move.
+Build the smallest thing that can prove you wrong.
+If the button needs a tutorial, try a different button.
+A bug you can reproduce is a bug you can study.
+The first listener for a music app is a pair of headphones.
+Name the function for the promise it makes.
+A feature earns its place when someone misses it.
+Watch someone use your app without telling them where to tap.
+Give the next reader the comment you wish you had found.
+A loading screen is part of the experience, too.
+A quiet interface leaves room for the music.
+A small fix can give a thousand people their time back.
+Write the test while you still remember what broke.
+The second version starts with a question from a user.
+Your next project might be the shortcut you keep wishing for.
+An empty state is a chance to teach the first step.
+One clear example can save a page of instructions.
+Try your design with one hand and a slow connection.
+Keep the first version small enough to finish.
+Learn a new tool by giving it a real job.
+The first sketch of an interface belongs on paper.
+A useful side project often starts with a daily annoyance.
+Read the failing test out loud. Listen for the assumption.
+Before adding a setting, try a better default.
+Good names make code easier to come back to.
+Leave the code a little easier to change.
+The best way to learn an API is to ask it a small question.
+Make the common action easy and the risky one reversible.
+An idea gets more interesting the moment you can tap it.
+The first draft is where you find the real problem.
