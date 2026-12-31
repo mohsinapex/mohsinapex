@@ -38,14 +38,14 @@ I'm Mohsin Raza, a Aspiring Software Engineer and Graphic Designer passionate ab
 </picture>
 <!-- /activity -->
 
-## (05) Say hi
+## (05) Say hi?
 
-Which gesture would you teach GestIQ next? [Send me your idea](mailto:mohsinapexx@gmail.com) or [connect on LinkedIn](https://www.linkedin.com/in/mohsinapex/).
+[Send me your idea](mailto:mohsinapexx@gmail.com) - [connect on LinkedIn](https://www.linkedin.com/in/mohsinapex/) [Be Friends?](https://www.instagram.com/mohsinapex/) .
 
 <!-- quote -->
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/quote-mobile.svg">
-  <img src="./assets/quote.svg" width="100%" alt="A quiet interface leaves room for the music.">
+  <img src="./assets/quote.svg" width="100%" alt="Make it work, make it right, make it fast.">
 </picture>
 <!-- /quote -->
 
