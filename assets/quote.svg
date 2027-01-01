@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="104" viewBox="0 0 880 104" role="img">
-<title>Make it work, make it right, make it fast.</title>
+<title>A quiet interface leaves room for the music.</title>
 <style>
 .bar {transform-box:fill-box; transform-origin:center bottom; animation:rise .75s ease-out backwards}
 @keyframes rise {from {transform:scaleY(.08)} to {transform:scaleY(1)}}
