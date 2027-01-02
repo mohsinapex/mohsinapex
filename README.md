@@ -6,7 +6,6 @@
 
 <img width="100%" src="assets/stats.svg" alt="stats" />
 
-<img width="100%" src="assets/streak.svg" alt="streak" />
 
 <img width="100%" src="assets/projects.svg" alt="projects" />
 
